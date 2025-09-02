@@ -1,0 +1,5 @@
+{
+  "name": "Copy of YouTube Thumbnail Generator",
+  "description": "An AI-powered application that generates compelling YouTube video thumbnails. Users provide a video title and a headshot, and the AI creates a custom, click-worthy thumbnail design.",
+  "requestFramePermissions": []
+}
